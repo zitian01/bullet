@@ -1,0 +1,161 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0 20px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info {
+  color: #ccc;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pageNumbers {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.button {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+}
+
+.button:hover:not(:disabled) {
+  background: rgba(255, 107, 107, 0.2);
+  border-color: #ff6b6b;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button:focus {
+  outline: 2px solid #ff6b6b;
+  outline-offset: 2px;
+}
+
+.navButton {
+  padding: 0 16px;
+  font-weight: 500;
+}
+
+.pageButton {
+  width: 40px;
+  height: 40px;
+  font-weight: 500;
+}
+
+.pageButton.active {
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+  color: white;
+}
+
+.ellipsis {
+  color: #666;
+  padding: 0 8px;
+  font-size: 14px;
+}
+
+.itemsPerPage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label {
+  color: #ccc;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.select {
+  background: #2a2a2a;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.select:hover {
+  border-color: #ff6b6b;
+}
+
+.select:focus {
+  border-color: #ff6b6b;
+  outline: 2px solid rgba(255, 107, 107, 0.2);
+  outline-offset: 2px;
+}
+
+.select option {
+  background: #2a2a2a;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    padding: 15px;
+  }
+  
+  .info {
+    text-align: center;
+    order: 3;
+  }
+  
+  .controls {
+    justify-content: center;
+    order: 1;
+  }
+  
+  .itemsPerPage {
+    justify-content: center;
+    order: 2;
+  }
+  
+  .button {
+    min-width: 36px;
+    height: 36px;
+    font-size: 13px;
+  }
+  
+  .navButton {
+    padding: 0 12px;
+  }
+  
+  .pageButton {
+    width: 36px;
+    height: 36px;
+  }
+}

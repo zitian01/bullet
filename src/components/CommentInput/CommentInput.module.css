@@ -1,0 +1,146 @@
+.container {
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #333;
+}
+
+.inputRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.textInput {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.textInput:focus {
+  border-color: #ff6b6b;
+}
+
+.textInput::placeholder {
+  color: #888;
+}
+
+.sendButton {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+}
+
+.sendButton:hover {
+  background: linear-gradient(135deg, #ee5a52, #dc4c47);
+  transform: translateY(-1px);
+}
+
+.sendButton:disabled {
+  background: #666;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.options {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.colorPicker {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.colorButton {
+  width: 24px;
+  height: 24px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.colorButton.active {
+  border-color: white;
+  transform: scale(1.2);
+}
+
+.typeSelector {
+  display: flex;
+  gap: 8px;
+}
+
+.typeButton {
+  padding: 6px 12px;
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 12px;
+}
+
+.typeButton.active {
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.sizeSelector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sizeSlider {
+  width: 80px;
+  height: 4px;
+  background: #333;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.sizeLabel {
+  color: #ccc;
+  font-size: 12px;
+  min-width: 40px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+    margin: 15px 0;
+  }
+  
+  .inputRow {
+    flex-direction: column;
+  }
+  
+  .textInput {
+    min-width: unset;
+  }
+  
+  .options {
+    justify-content: space-between;
+  }
+}
